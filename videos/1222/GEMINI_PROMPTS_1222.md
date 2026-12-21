@@ -137,34 +137,37 @@ Eine Person pro Reihe und Spalte. So stehen alle.
 Nur Karim war im selben Raum wie das Trikot. Der Täter ist Karim!
 Vierzig Fälle wie dieser im Buch Handy aus, Hirn an. Link in der Bio. Folge uns!
 
-## DE B (gameplay) -> save as de_gp.wav
+## DE B (gameplay, Handy aus Fall 13) -> save as de_gp.wav
 
 Lies diese Zeilen wie eine echte Person, die auf dem Handy ein Krimi-Rätsel spielt und laut nachdenkt: locker, natürlich, ohne Eile, ein bisschen aufgeregt, wenn sie etwas entdeckt. Nicht wie ein Sprecher. Mach nach jeder Zeile eine Sekunde Pause.
 
-Okay, ein neuer Fall aus Little Bendham: Die Uhr bleibt stehen.
-Ich lese die Geschichte. Jeden Samstag zog Barnaby Punkt neun die Dorfuhr auf. An diesem Samstag blieb die Uhr stehen, und Barnaby wurde oben im Uhrturm gefunden.
-Er hatte überall erzählt, er kenne ein Geheimnis, das das ganze Dorf erschüttern werde.
-Am Schwarzen Brett hing ein Zettel, in der krummsten Handschrift, die der Inspector je gesehen hatte.
-Drei Verdächtige: Mr. Pell, der Gemeindeschreiber. Penny Quill, die Postmeisterin. Und Dr. Fennel, der Dorfarzt.
-Zuerst der Knickzettel. Mal sehen.
-Unten links: M, R. Mister.
-Hier oben: P, E, L, L. Pell!
-Unten: S, A... nein, falsch. Andersrum: saß!
-Rechts: I, M. Im.
-Und der lange, um die Ecke: Archiv!
-Mister Pell saß im Archiv! Jetzt die Hinweise, ganz langsam.
-Der Messingleuchter ist zu schwer, um ihn die Turmtreppe hinaufzutragen.
-Dr. Fennel hat schreckliche Höhenangst.
-Seit seinem Unfall von 1998 weigert sich Dr. Fennel, das Aufzugseil anzufassen.
-Der Leuchter hinterlässt grüne Flecken, und Dr. Fennels Hände waren makellos sauber.
-Ab ins Raster. Pell saß im Archiv: Haken.
-Dr. Fennel hat Höhenangst, also war er nicht im Uhrturm. Dann bleibt für ihn nur der Heizraum.
-Und Penny Quill? Nur der Uhrturm ist noch frei. Genau dort wurde Barnaby gefunden!
-Jetzt die Waffen. Fennel fasst das Seil nicht an, und seine Hände waren sauber. Also kein Leuchter.
-Dann hatte Fennel das Kassenbuch.
-Der Leuchter ist zu schwer für die Turmtreppe. Quill war oben im Turm, also hatte sie keinen Leuchter.
-Für Quill bleibt nur das Aufzugseil. Und Pell hatte den Leuchter.
-Ich prüfe noch mal, bevor ich jemanden beschuldige. Wer war am Tatort, im Uhrturm? Nicht Pell, der saß im Archiv. Nicht Fennel, der hat Höhenangst.
-Es war Penny Quill, mit dem Aufzugseil, im Uhrturm. Sie war's!
+Okay, ein neuer Fall: Maries Taschenrechner ist weg.
+Donnerstag, sechzehn Uhr fünfzehn. Turniertag beim TSV Lindenpark. Überall Taschen, Trikots und Gebrüll.
+Marie hatte ihren Taschenrechner eben noch in der Hand. Wenig später ist er weg.
+Vier Leute sind noch im Sportverein. Ich muss alle auf den Plan setzen und herausfinden, wer es war.
+Die Verdächtigen: Vincent, der Neue. Jonas, Kapitän der Fußball-AG. Lea, die alles mitfilmt. Und Dario, Kapitän der Basketball-AG.
+Gut, ich lese die Hinweise, ganz in Ruhe.
+Maries Taschenrechner wurde später im Vereinsheim gefunden, gut versteckt.
+Vincent stand direkt neben einem Sitzsack.
+Jonas war weiter nördlich als Dario.
+In derselben Spalte wie Lea befand sich ein Tisch.
+In derselben Spalte wie der Taschenrechner befand sich ein Tisch.
+Ein Hinweis fehlt noch: das Knickwort. Suchen wir es.
+In der Mitte: D, A, R, I, O. Dario!
+Oben: W, A, R. War.
+Unten zwei Wörter: in... und der.
+Und links: K, A, B... nein, andersrum. Kabine!
+Dario war in der Kabine! Jetzt zum Plan. Erst denken, dann setzen.
+Der Taschenrechner ist im Vereinsheim, und in seiner Spalte steht ein Tisch. Das Vereinsheim hat nur in der ersten Spalte einen Tisch.
+Also liegt der Taschenrechner irgendwo in Spalte A. Die genaue Reihe weiß ich noch nicht.
+Lea hat auch einen Tisch in ihrer Spalte. Spalte A ist schon belegt, also ist Lea in der Mittelspalte, aber nicht auf dem Tisch.
+Jetzt das Wichtigste: Jemand muss mit dem Taschenrechner im Vereinsheim sein. Dario ist in der Kabine, Lea und Vincent kommen da nicht hin. Bleibt nur Jonas.
+Jonas ist weiter nördlich als Dario. Dario kann nicht ganz unten sein, die Kabine reicht nicht so weit. Also muss Jonas hoch, hierhin.
+Vincent steht neben dem Sitzsack. Die Reihe darunter ist jetzt besetzt, also links daneben.
+Lea, in der Mittelspalte. Die zweite Reihe ist besetzt, also hier unten.
+Dario, in der Kabine, unter Jonas. Ich setze ihn hierhin...
+Moment, nein! Gleiche Spalte wie Vincent. Dario rückt ein Feld nach rechts.
+Und der Taschenrechner: Spalte A, und nur die unterste Reihe ist noch frei.
+Ich prüfe, bevor ich jemanden beschuldige. Wer ist mit dem Taschenrechner im Vereinsheim? Vincent und Lea nicht, Dario ist in der Kabine.
+Nur Jonas. Er war allein mit dem Taschenrechner. Er war's!
 Gelöst! Jetzt du: kostenlos spielen auf bendwords punkt com.
-
