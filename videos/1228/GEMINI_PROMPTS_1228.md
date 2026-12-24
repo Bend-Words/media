@@ -1,3 +1,5 @@
+> **24 Dec update:** the GAMEPLAY scripts below are replaced by the short versions in GEMINI_PROMPTS_1228_SHORT.md (each folded word said alone + a rules line, about 1 minute). Record the challenge (`_a_`) scripts from this file as before.
+
 # Voices for 28 Dec 2026 (6 recordings)
 
 Google AI Studio > Generate speech, voice **Charon**. Paste the style line, then the lines, keeping the line breaks. Save with the file name shown.
