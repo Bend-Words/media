@@ -1,3 +1,5 @@
+> **REPLACED on 25 Dec. Record from GEMINI_PROMPTS_1226_FINAL.md only.**
+
 # SHORT gameplay voices for 26 Dec 2026 (about 45-60 s each)
 
 Google AI Studio > Generate speech, voice **Charon**. Paste the style line, then the lines, keeping the line breaks. These REPLACE the long gameplay scripts in GEMINI_PROMPTS_1226.md (the challenge `_a_` scripts there stay the same).
@@ -7,19 +9,21 @@ New since 24 Dec: the folded-word line says each word ALONE with a real pause, a
 
 Lis ces lignes comme une vraie personne qui joue sur son téléphone et réfléchit à voix haute : naturelle, rythme vif mais clair, un peu excitée quand elle trouve. Pas comme un narrateur. Fais une courte pause entre chaque ligne. Dans la ligne du mot plié, dis chaque mot tout seul, avec une vraie pause d'une seconde entre les mots.
 
-Qui a tué Madame Arnaud ? Quatre suspects, un seul coupable. On le trouve ensemble.
+Qui a tué Maître Lacroix ? Cinq suspects, un seul coupable. On le trouve ensemble.
 D'abord, le mot plié.
-Irène. … Était. … Dans. … Le. … Hall !
+Paulette. … Se. … Tenait. … Sur. … Un. … Tapis !
 Nouvel indice. Maintenant, le plan.
 Rappel des règles : une seule personne par rangée et par colonne, et personne sur une table, une plante ou une armoire.
-Il y avait une chaise dans la même rangée que Paulette. Ici.
-Irène était dans le hall. Deux cases possibles pour Irène : ici, ou là.
+Le corps de Maître Lacroix a été retrouvé au secrétariat. Ici.
+Gustave se tenait sur un tapis. Deux cases possibles pour Gustave : ici, ou là.
 Je tente celle-ci.
-Ah non, attendez ! Avec Irène ici, Odette n'a plus aucune case possible. Irène va sur l'autre case.
-Le corps, ici.
-Il y avait une chaise dans la même colonne qu’Odette. Ici.
-Mathilde, la dernière case.
-Qui est seul avec Madame Arnaud ? Écris ta réponse en commentaire ! Et joue gratuitement sur bendwords point com.
+Hmm, non. Avec Gustave ici, les autres indices ne collent plus. Gustave va sur l'autre case.
+Paulette se trouvait plus au nord que Théo. Ici.
+Mathilde, ici.
+Il y avait une armoire dans la même rangée que Théo. Ici.
+Irène, la dernière case.
+Qui est seul avec Maître Lacroix ? Écris ta réponse en commentaire ! Et joue gratuitement sur bendwords point com.
+Abonne-toi pour plus d'enquêtes ! Nos livres sont sur Amazon, lien en bio.
 
 ## ES26 gameplay (short) -> es_gp_1226.wav
 
@@ -39,6 +43,7 @@ Pruebo esta.
 Mmm, no. Con el señor Bravo aquí, las demás pistas ya no encajan. El señor Bravo va a la otra.
 Y Teo, la última casilla.
 ¿Quién está a solas con el reloj de Diego? ¡Escribe tu respuesta en comentarios! Y juega gratis en bendwords punto com.
+¡Síguenos para más casos! Nuestros libros están en Amazon, enlace en la bio.
 
 ## DE26 gameplay (short) -> de_gp_1226.wav
 
@@ -58,3 +63,4 @@ In derselben Reihe wie Frau Fuchs befand sich ein Sitzsack. Hier.
 Zoe, hier.
 Und Ole: das letzte Feld.
 Wer ist allein mit Lenis Tablet? Schreib deine Antwort in die Kommentare! Und spiel kostenlos auf bendwords punkt com.
+Folge uns für mehr Fälle! Unsere Bücher gibt es auf Amazon, Link in der Bio.

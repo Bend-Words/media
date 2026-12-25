@@ -1,3 +1,7 @@
+> **REPLACED on 25 Dec. Record from GEMINI_PROMPTS_1226_FINAL.md only.**
+
+> **25 Dec update:** every last line now asks to follow and says our books are on Amazon.
+>
 > **24 Dec update:** the GAMEPLAY scripts below are replaced by the short versions in GEMINI_PROMPTS_1226_SHORT.md (each folded word said alone + a rules line, about 1 minute). Record the challenge (`_a_`) scripts from this file as before.
 
 # Voices for 26 Dec 2026 (6 recordings)
@@ -22,7 +26,7 @@ Mettez la vidéo sur pause… et trouvez le coupable ! Jouez gratuitement sur be
 Le mot plié dit : Lucien était assis sur une chaise.
 Une personne par rangée et par colonne. Voici le placement.
 Fanny est la seule personne dans la même pièce que la victime. C'est Fanny qui a tué Monsieur Renaud !
-Soixante enquêtes comme celle-ci dans le livre Meurtres à Saint-Clément. Lien en bio. Abonnez-vous !
+Soixante enquêtes comme celle-ci dans le livre Meurtres à Saint-Clément. Abonnez-vous pour plus d'enquêtes ! Nos livres sont sur Amazon, lien en bio.
 
 ## FR gameplay -> fr_gp_1226.wav
 
@@ -79,7 +83,7 @@ Pausa el vídeo… ¡y encuentra al culpable! Juega gratis en bendwords punto co
 La palabra doblada dice: Carla estaba sentada en una colchoneta.
 Una persona por fila y por columna. Esta es la solución.
 Solo Darío estaba en la misma sala que la botella térmica. ¡Fue Darío!
-Cuarenta casos como este en el libro Móvil fuera, mente encendida. Enlace en la bio. ¡Síguenos!
+Cuarenta casos como este en el libro Móvil fuera, mente encendida. ¡Síguenos para más casos! Nuestros libros están en Amazon, enlace en la bio.
 
 ## ES gameplay -> es_gp_1226.wav
 
@@ -139,7 +143,7 @@ Halte das Video an… und finde heraus, wer es war! Kostenlos spielen auf bendwo
 Das Knickwort sagt: Jonas saß auf einer Matte.
 Eine Person pro Reihe und Spalte. So stehen alle.
 Nur Ole war im selben Raum wie Jakobs Schlüsselbund. Ole war's!
-Vierzig Fälle wie dieser im Buch Handy aus, Hirn an. Link in der Bio. Folge uns!
+Vierzig Fälle wie dieser im Buch Handy aus, Hirn an. Folge uns für mehr Fälle! Unsere Bücher gibt es auf Amazon, Link in der Bio.
 
 ## DE gameplay -> de_gp_1226.wav
 

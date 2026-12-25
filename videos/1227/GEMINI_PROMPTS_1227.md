@@ -1,3 +1,7 @@
+> **REPLACED on 25 Dec. Record from GEMINI_PROMPTS_1227_FINAL.md only.**
+
+> **25 Dec update:** every last line now asks to follow and says our books are on Amazon.
+>
 > **24 Dec update:** the GAMEPLAY scripts below are replaced by the short versions in GEMINI_PROMPTS_1227_SHORT.md (each folded word said alone + a rules line, about 1 minute). Record the challenge (`_a_`) scripts from this file as before.
 
 # Voices for 27 Dec 2026 (7 recordings)
@@ -17,7 +21,8 @@ The last one goes back to OUT on the left. M, O, N, K, then E, down here...
 Wait. There's no Y next to this E. And this row would have six track squares, but it says five.
 Back up. E is on the left instead, then Y, and out. Monkey!
 Yes! The train is rolling. Camel, tapir, monkey. All delivered.
-Your turn. A new train puzzle every day, free on bendwords dot com. And a hundred and thirty-two more in the Cargo Line book. Link in bio.
+Your turn. A new train puzzle every day, free on bendwords dot com.
+A hundred and thirty-two more are in the Cargo Line book. Follow for more! Our books are on Amazon, link in bio.
 
 ## FR A (challenge, enquête 22) -> fr_a_1227.wav
 
@@ -40,7 +45,7 @@ Mettez la vidéo sur pause… et trouvez le coupable ! Jouez gratuitement sur be
 Le mot plié dit : Raymond était dans le salon.
 Une personne par rangée et par colonne. Voici le placement.
 Odette est la seule personne dans la même pièce que la victime. C'est Odette qui a tué Madame Guérin !
-Soixante enquêtes comme celle-ci dans le livre Meurtres à Saint-Clément. Lien en bio. Abonnez-vous !
+Soixante enquêtes comme celle-ci dans le livre Meurtres à Saint-Clément. Abonnez-vous pour plus d'enquêtes ! Nos livres sont sur Amazon, lien en bio.
 
 ## FR gameplay -> fr_gp_1227.wav
 
@@ -101,7 +106,7 @@ Pausa el vídeo… ¡y encuentra al culpable! Juega gratis en bendwords punto co
 La palabra doblada dice: Javi estaba sentado en una colchoneta.
 Una persona por fila y por columna. Esta es la solución.
 Solo el profe Ferrer estaba en la misma sala que la sudadera. ¡Fue el profe Ferrer!
-Cuarenta casos como este en el libro Móvil fuera, mente encendida. Enlace en la bio. ¡Síguenos!
+Cuarenta casos como este en el libro Móvil fuera, mente encendida. ¡Síguenos para más casos! Nuestros libros están en Amazon, enlace en la bio.
 
 ## ES gameplay -> es_gp_1227.wav
 
@@ -155,7 +160,7 @@ Hinweis drei: Penny Quill findet die Amtskette protzig und würde sie nie anfass
 Hinweis vier: Der Brieföffner blieb am Postschalter.
 Und der letzte Hinweis steckt im Knickzettel. Verbinde benachbarte Buchstaben zu einem Satz.
 Halte das Video an! Wer war's, womit und wo? Schreib deine Antwort in die Kommentare. Kostenlos spielen auf bendwords punkt com.
-Sechzig Fälle wie dieser im Buch Mord in Little Bendham. Link in der Bio. Folge uns!
+Sechzig Fälle wie dieser im Buch Mord in Little Bendham. Folge uns für mehr Fälle! Unsere Bücher gibt es auf Amazon, Link in der Bio.
 
 ## DE gameplay -> de_gp_1227.wav
 

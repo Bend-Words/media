@@ -1,3 +1,5 @@
+> **REPLACED on 25 Dec. Record from GEMINI_PROMPTS_1227_FINAL.md only.**
+
 # SHORT gameplay voices for 27 Dec 2026 (about 45-60 s each)
 
 Google AI Studio > Generate speech, voice **Charon**. Paste the style line, then the lines, keeping the line breaks. These REPLACE the long gameplay scripts in GEMINI_PROMPTS_1227.md (the challenge `_a_` scripts there stay the same).
@@ -21,6 +23,7 @@ Je tente celle-ci.
 Hmm, non. Avec Fanny ici, les autres indices ne collent plus. Fanny va sur l'autre case.
 Théo, la dernière case.
 Qui est seul avec Monsieur Quentel ? Écris ta réponse en commentaire ! Et joue gratuitement sur bendwords point com.
+Abonne-toi pour plus d'enquêtes ! Nos livres sont sur Amazon, lien en bio.
 
 ## ES27 gameplay (short) -> es_gp_1227.wav
 
@@ -40,6 +43,7 @@ Sofía estaba sentada en un puf. Aquí.
 Lucía, aquí.
 Y la camiseta firmada de Rubén, la última casilla.
 ¿Quién está a solas con la camiseta firmada de Rubén? ¡Escribe tu respuesta en comentarios! Y juega gratis en bendwords punto com.
+¡Síguenos para más casos! Nuestros libros están en Amazon, enlace en la bio.
 
 ## DEK27 gameplay (short) -> dek_gp_1227.wav
 
@@ -61,3 +65,4 @@ Und Joan Nettle bleibt der Tontopf.
 Die Milchkanne stand im Hühnerstall. Dunn hatte die Milchkanne, also war Dunn im Hühnerstall.
 Lamb war nicht im Obstgarten, der Hühnerstall ist besetzt. Also war Lamb in der Scheune. Und Nettle im Obstgarten.
 Wer war's, womit und wo? Schreib deine Antwort in die Kommentare! Und spiel kostenlos auf bendwords punkt com.
+Folge uns für mehr Fälle! Unsere Bücher gibt es auf Amazon, Link in der Bio.

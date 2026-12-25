@@ -1,3 +1,7 @@
+> **REPLACED on 25 Dec. Record from GEMINI_PROMPTS_1228_FINAL.md only.**
+
+> **25 Dec update:** every last line now asks to follow and says our books are on Amazon.
+>
 > **24 Dec update:** the GAMEPLAY scripts below are replaced by the short versions in GEMINI_PROMPTS_1228_SHORT.md (each folded word said alone + a rules line, about 1 minute). Record the challenge (`_a_`) scripts from this file as before.
 
 # Voices for 28 Dec 2026 (6 recordings)
@@ -25,7 +29,7 @@ Mettez la vidéo sur pause… et trouvez le coupable ! Jouez gratuitement sur be
 Le mot plié dit : Colette était assise dans un fauteuil.
 Une personne par rangée et par colonne. Voici le placement.
 le docteur Duval est la seule personne dans la même pièce que la victime. C'est le docteur Duval qui a tué Madame Mercier !
-Soixante enquêtes comme celle-ci dans le livre Meurtres à Saint-Clément. Lien en bio. Abonnez-vous !
+Soixante enquêtes comme celle-ci dans le livre Meurtres à Saint-Clément. Abonnez-vous pour plus d'enquêtes ! Nos livres sont sur Amazon, lien en bio.
 
 ## FR gameplay -> fr_gp_1228.wav
 
@@ -87,7 +91,7 @@ Pausa el vídeo… ¡y encuentra al culpable! Juega gratis en bendwords punto co
 La palabra doblada dice: Víctor estaba en el aula.
 Una persona por fila y por columna. Esta es la solución.
 Solo Lucía estaba en la misma sala que la medalla. ¡Fue Lucía!
-Cuarenta casos como este en el libro Móvil fuera, mente encendida. Enlace en la bio. ¡Síguenos!
+Cuarenta casos como este en el libro Móvil fuera, mente encendida. ¡Síguenos para más casos! Nuestros libros están en Amazon, enlace en la bio.
 
 ## ES gameplay -> es_gp_1228.wav
 
@@ -147,7 +151,7 @@ Halte das Video an… und finde heraus, wer es war! Kostenlos spielen auf bendwo
 Das Knickwort sagt: Sofia war in der Schwimmhalle.
 Eine Person pro Reihe und Spalte. So stehen alle.
 Nur Frau Roth war im selben Raum wie Hannas Pokal. Frau Roth war's!
-Vierzig Fälle wie dieser im Buch Handy aus, Hirn an. Link in der Bio. Folge uns!
+Vierzig Fälle wie dieser im Buch Handy aus, Hirn an. Folge uns für mehr Fälle! Unsere Bücher gibt es auf Amazon, Link in der Bio.
 
 ## DE gameplay -> de_gp_1228.wav
 
