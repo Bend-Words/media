@@ -9,21 +9,21 @@ New since 24 Dec: the folded-word line says each word ALONE with a real pause, a
 
 Lis ces lignes comme une vraie personne qui joue sur son téléphone et réfléchit à voix haute : naturelle, rythme vif mais clair, un peu excitée quand elle trouve. Pas comme un narrateur. Fais une courte pause entre chaque ligne. Dans la ligne du mot plié, dis chaque mot tout seul, avec une vraie pause d'une seconde entre les mots.
 
-Qui a tué Monsieur Huet ? Six suspects, un seul coupable. On le trouve ensemble.
+Qui a tué Monsieur Collin ? Six suspects, un seul coupable. On le trouve ensemble.
 D'abord, le mot plié.
-Simone. … Était. … Au. … Secrétariat !
+Agathe. … Se. … Tenait. … Sur. … Un. … Tapis !
 Nouvel indice. Maintenant, le plan.
 Rappel des règles : une seule personne par rangée et par colonne, et personne sur une table, une plante ou une armoire.
-Lucien se tenait juste à côté d’un fauteuil. Deux cases possibles pour Lucien : ici, ou là.
+Agathe se tenait sur un tapis. Deux cases possibles pour Agathe : ici, ou là.
 Je tente celle-ci.
-Ah non, attendez ! Avec Lucien ici, Théo n'a plus aucune case possible. Lucien va sur l'autre case.
-Le corps de Monsieur Huet a été retrouvé dans le hall. Ici.
-Simone était au secrétariat. Ici.
-Odette était assise sur une chaise. Ici.
-Bernard se tenait juste à côté d’un fauteuil. Ici.
-Gustave, ici.
-Théo, la dernière case.
-Qui est seul avec Monsieur Huet ? Écris ta réponse en commentaire ! Et joue gratuitement sur bendwords point com.
+Ah non, attendez ! Avec Agathe ici, Jules n'a plus aucune case possible. Agathe va sur l'autre case.
+Il y avait un tapis dans la même rangée que Jules. Ici.
+Le comte se tenait juste à côté d’un tapis. Ici.
+Norbert était assis dans un fauteuil. Ici.
+Le corps de Monsieur Collin a été retrouvé sur la terrasse. Ici.
+Le docteur Duval se tenait juste à côté d’un fauteuil. Ici.
+Edmond, la dernière case.
+Qui est seul avec Monsieur Collin ? Écris ta réponse en commentaire ! Et joue gratuitement sur bendwords point com.
 Abonne-toi pour plus d'enquêtes ! Nos livres sont sur Amazon, lien en bio.
 
 ## ES28 gameplay (short) -> es_gp_1228.wav
