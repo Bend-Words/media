@@ -1,6 +1,6 @@
 # Voices for 31 Dec 2026 (made by Claude with Gemini, voice Brio)
 
-Still to add: French 3D (i55), Spanish 3D, German Handy aus 3D (i38), English train gameplay, English roots book.
+Voices 1 to 4 made 28 Dec, 5 to 10 on 29 Dec.
 
 ## 1. German Krimis challenge (07:00), Fall 11 (CASE=10): save as dek_a_1231.wav
 
@@ -87,3 +87,93 @@ Das Knickwort sagt: Lea saß auf einem Stuhl.
 Eine Person pro Reihe und Spalte. So stehen alle.
 Nur Jonas war im selben Raum wie Juris Geldbeutel. Jonas war's!
 Vierzig Fälle wie dieser im Buch Handy aus, Hirn an. Folge uns für mehr Fälle! Unsere Bücher gibt es auf Amazon, Link in der Bio.
+
+## 5. French 3D mystery, Enquête 56: save as clement55.wav
+
+un inspecteur français, calme et mystérieux
+
+C'était Colette. Nouvelle enquête. Encore Colette, tout près du corps. Mais cette fois, elle est innocente.
+
+Le coupable est la seule personne dans la même pièce que la victime. Suivez les murs.
+
+Alors, qui a tué l’avocat ? Écrivez la première lettre.
+
+Meurtres à Saint-Clément. Soixante enquêtes logiques, avec un plan et un mot caché.
+
+Abonnez-vous pour la suite. Nos livres sont sur Amazon.
+
+## 6. Spanish 3D mystery, caso 39: save as movil38.wav
+
+un inspector español, tranquilo y misterioso
+
+Fue Eric. Nuevo caso. Óscar estaba a un paso de la medalla. Y sin embargo, es inocente.
+
+El culpable es la única persona en la misma sala que la medalla. Sigue las paredes.
+
+Entonces, ¿quién se llevó la medalla? Escribe la primera letra.
+
+Móvil fuera, mente encendida. Cuarenta casos de lógica, con un plano y un mensaje escondido.
+
+Síguenos para más casos. Nuestros libros están en Amazon.
+
+## 7. German Handy aus 3D mystery, Fall 39: save as handy38.wav
+
+ein deutscher Kommissar, ruhig und geheimnisvoll
+
+Es war Mister Barrel. Neuer Fall. Greta war ganz nah an der Medaille. Und trotzdem ist sie unschuldig.
+
+Der Täter ist die einzige Person im selben Raum wie die Medaille. Folge den Wänden.
+
+Also, wer hat die Medaille gestohlen? Schreib den ersten Buchstaben.
+
+Handy aus, Hirn an. Vierzig Logikfälle, mit einem Plan und einer versteckten Botschaft.
+
+Folge uns für mehr Fälle. Unsere Bücher gibt es auf Amazon.
+
+## 8. English book reel, Greek and Latin Roots (page 39): save as roots.wav
+
+a clever, friendly word detective, curious and lively, never robotic
+
+A suspect, an inspector, and a pair of spectacles. What do they have in common?
+
+One old Latin word part. Spect.
+
+It hides in respect, and in spectator, too.
+
+So what does spect mean? Comment your guess.
+
+The Greek and Latin Roots Workbook. Seventy-two word parts, for grades four to eight.
+
+Follow for more. Our books are on Amazon.
+
+## 9. English "comment your number" reel, Large Print Cozy Winter (puzzle 67): save as cozy.wav
+
+a warm, cheerful game show host with a calm voice, playful and clear, never robotic
+
+How many words can you find in ten seconds? Words can bend, like this. Hare.
+
+Your turn. Ready? Go!
+
+Stop! How many did you find? Comment your number.
+
+There are six. Did you spot the hedgehog?
+
+Large Print Cozy Winter. One hundred word puzzles, in big, clear letters.
+
+Follow for more puzzles. Our books are on Amazon.
+
+## 10. English train gameplay, Moon Express: save as en_train_gp_1231.wav
+
+Read this like a real person playing a puzzle game on their phone and thinking out loud. Relaxed, natural, a little excited when something clicks, not a narrator. Pause one second between lines.
+
+Okay, new train puzzle. The Moon Express. Four things from space on board, and I have to find them.
+Rules: one track from IN to OUT. The letters on the track spell the cargo. The numbers say how many track squares go in each row and column. The last column says zero, so the track never goes there.
+The train comes in on the left. P, L, U, T, O. Pluto!
+Wait. The top row needs two track squares, and I have none up there.
+Back up. There's another O, right above the T. Pluto!
+Now M, then down. O, O, and N. Moon!
+Keep going down. N, E, B, U, L, A. Nebula!
+Last one. M, A, R, S, and out. Mars!
+Yes! The train is rolling. Pluto, moon, nebula, Mars. All delivered.
+Your turn. A new train puzzle every day, free on bendwords dot com.
+A hundred and thirty-two more are in the Cargo Line book. Follow for more! Our books are on Amazon, link in bio.
