@@ -103,3 +103,19 @@ So what goes in the corner? Comment your number.
 Large Print Kakuro. Eighty number puzzles, in big, clear print.
 
 Follow for more puzzles. Our books are on Amazon.
+
+## 10. English train gameplay, Weather Express: save as en_train_gp_0102.wav
+
+Read this like a real person playing a puzzle game on their phone and thinking out loud. Relaxed, natural, a little excited when something clicks, not a narrator. Pause one second between lines.
+
+Okay, new train puzzle. The Weather Express. Four weather words on board, and I have to find them.
+Rules: one track from IN to OUT. The letters on the track spell the cargo. The numbers say how many track squares go in each row and column. The top row says six, so the track fills that whole row.
+The train comes in at the top. S, U, N, then down. N, Y. Sunny!
+Next one. G, A, then down. L, E. Gale!
+Wait. The fourth row needs only one track square, and I have two.
+Back up. There's another L, right above the A. L, E. Gale!
+Now the top row. B, R, E, then down. E, Z, E. Breeze!
+Last one. Keep going down. F, O, then left, G, and out. Fog!
+Yes! The train is rolling. Sunny, gale, breeze, fog. All delivered.
+Your turn. A new train puzzle every day, free on bendwords dot com.
+A hundred and thirty-two more are in the Cargo Line book. Follow for more! Our books are on Amazon, link in bio.
