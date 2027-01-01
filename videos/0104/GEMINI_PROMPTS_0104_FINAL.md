@@ -116,3 +116,21 @@ Siete, tres. Cuatro, nueve. Dos, ocho.
 Móvil fuera, mente encendida. Cuarenta casos de lógica, con un plano y un mensaje escondido.
 
 Síguenos para más. Nuestros libros están en Amazon.
+
+## 7. English station train, Cargo Line (4 Jan 13:05): save as plane.wav
+
+warm and playful, like someone showing you a clever little trick, never robotic
+
+It looks like plane. But it's a train.
+
+Every station is a letter. In the right order, they spell a country.
+
+First stop, N.
+
+Next stop, E.
+
+Where does it end? Comment the country.
+
+Cargo Line. One hundred and thirty-two train track puzzles, easy to hard. All you need is a pencil.
+
+Follow for more puzzles. Our books are on Amazon.
