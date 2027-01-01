@@ -45,7 +45,7 @@ Mettez la vidéo sur pause… et trouvez le coupable ! Jouez gratuitement sur be
 Le mot plié dit : Bernard était dans la cuisine.
 Une personne par rangée et par colonne. Voici le placement.
 Le docteur Duval est la seule personne dans la même pièce que la victime. C'est le docteur Duval qui a tué Madame Jacquet !
-Soixante enquêtes comme celle-ci dans le livre Meurtres à Saint-Clément. Abonnez-vous pour plus d'enquêtes ! Le livre est sur Amazon, et en PDF à imprimer sur Etsy. Lien en bio.
+Soixante enquêtes comme celle-ci dans le livre Meurtres à Saint-Clément. Abonnez-vous pour plus d'enquêtes ! Le livre est sur Amazon, lien en bio, et en PDF à imprimer sur Etsy.
 
 ## 3. Spanish challenge, i32: save as es_a_0105.wav
 
@@ -69,7 +69,7 @@ Pausa el vídeo… ¡y encuentra al culpable! Juega gratis en bendwords punto co
 La palabra doblada dice: Lucía estaba en la biblioteca.
 Una persona por fila y por columna. Esta es la solución.
 Solo el profe Romero estaba en la misma sala que el trofeo. ¡Fue el profe Romero!
-Cuarenta casos como este en el libro Móvil fuera, mente encendida. ¡Síguenos para más casos! El libro está en PDF para imprimir en Etsy, y en papel en Amazon. Enlace en la bio.
+Cuarenta casos como este en el libro Móvil fuera, mente encendida. ¡Síguenos para más casos! El libro está en PDF para imprimir en Etsy, y en papel en Amazon, enlace en la bio.
 
 ## 4. French witness code, Saint-Clément: save as witfr.wav
 
