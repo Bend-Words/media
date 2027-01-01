@@ -26,7 +26,7 @@ Follow for more puzzles. Our books are on Amazon.
 Lis ce texte en français de France, comme un narrateur de série policière : voix posée, un peu mystérieuse, rythme vivant, jamais robotique. Marque une pause d'une seconde entre chaque ligne.
 
 Ce n'est pas le comte. Alors, qui a tué Madame Jacquet ?
-Vendredi, 19 h. La grande roue du vieux moulin tournait encore, et la farine flottait dans la lumière des lampes. Madame Jacquet, professeure de latin, y était venue pour une visite que personne n’attendait. Au moment du départ, on l’a découverte sans vie.
+Vendredi, 19 h. Madame Jacquet, professeure de latin, est retrouvée sans vie dans le vieux moulin.
 Six personnes se trouvaient au moulin : le docteur Duval, médecin du village. Gustave, le pêcheur. Hélène, la fleuriste. Le comte de Vaubrun. Bernard, le boucher. Et Mathilde, la pharmacienne.
 Placez chaque personne sur le plan grâce aux indices.
 Indice numéro un. Le corps de Madame Jacquet a été retrouvé dans la réserve.
