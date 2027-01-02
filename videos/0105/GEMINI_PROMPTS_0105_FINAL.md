@@ -28,7 +28,7 @@ Lis ce texte en français de France, comme un narrateur de série policière : v
 Ce n'est pas le comte. Alors, qui a tué Madame Jacquet ?
 Vendredi, 19 h. Madame Jacquet, professeure de latin, est retrouvée sans vie dans le vieux moulin.
 Six personnes se trouvaient au moulin : le docteur Duval, médecin du village. Gustave, le pêcheur. Hélène, la fleuriste. Le comte de Vaubrun. Bernard, le boucher. Et Mathilde, la pharmacienne.
-Placez chaque personne sur le plan grâce aux indices.
+Les règles : une seule personne par rangée et par colonne, victime comprise. Jamais sur une table, une plante ou une armoire. Juste à côté, ce n'est jamais en diagonale. Et le coupable est seul dans la pièce avec la victime.
 Indice numéro un. Le corps de Madame Jacquet a été retrouvé dans la réserve.
 Indice numéro deux. Le corps gisait juste à côté d’une table.
 Indice numéro trois. Il y avait une armoire dans la même rangée que le docteur Duval.
@@ -54,7 +54,7 @@ Lee este texto en español de España, como el narrador de una serie de misterio
 ¿Sabrás resolver este caso? ¿Quién se llevó el trofeo de Candela?
 Jueves, 18:15. El instituto Los Olivos está casi vacío. Solo quedan las actividades de la tarde. Candela quiere enseñar su trofeo a todo el mundo, pero se distrae. Poco después, falta el trofeo de Candela.
 Seis personas siguen en el instituto: El profe Romero, el tutor. Javi, segundo B, capitán del equipo de fútbol. Kike, primero C, campeón de ajedrez. Lucía, segundo B, lo graba todo. Óscar, segundo A, va a todas partes en monopatín. Y Zoe, primero C, del club de protección animal.
-Coloca a cada persona en el plano con las pistas.
+Las reglas: una sola persona por fila y por columna, o el objeto robado. Nunca encima de una mesa, una planta o un armario. Justo al lado, nunca en diagonal. Y el culpable es la única persona en la sala del objeto.
 Pista número uno. El trofeo de Candela apareció más tarde en el aula, bien escondido.
 Pista número dos. Javi estaba de pie justo al lado de una planta.
 Pista número tres. En la misma fila que Zoe había una colchoneta.
